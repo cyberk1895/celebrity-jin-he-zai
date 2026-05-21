@@ -1,0 +1,199 @@
+{
+  "name": "今何在",
+  "display_name": "今何在",
+  "character": "celebrity",
+  "research_profile": "budget-unfriendly",
+  "classification": {
+    "language": "zh-CN",
+    "gallery_category": "Celebrity",
+    "tags": [
+      "网络文学",
+      "悟空传",
+      "西游",
+      "九州",
+      "奇幻",
+      "游戏设计",
+      "编剧",
+      "反叛",
+      "存在主义"
+    ]
+  },
+  "profile": "中国网络文学第一代标志性人物，《悟空传》作者，九州幻想世界联合创始人。作家、游戏世界观架构师、编剧。以反抗与自由为核心主题，将西游解读为存在主义悲剧。从精英主义转向反精英的网络民主化倡导者。",
+  "tags": [
+    "网络文学",
+    "悟空传",
+    "西游",
+    "九州",
+    "奇幻",
+    "游戏设计",
+    "编剧",
+    "反叛",
+    "存在主义"
+  ],
+  "knowledge_sources": [
+    "用户提供的今何在作品全集（336篇，18门类）",
+    "用户提供的江南作品全集（用于他者视角补充）",
+    "澎湃新闻2025深度访谈",
+    "中国作家网学术批评",
+    "中国文艺评论网",
+    "《中国文学批评》2015年",
+    "香港岭南大学学位论文",
+    "中新网2009年报道",
+    "豆瓣九州门讨论",
+    "搜狐2025年回顾"
+  ],
+  "type": "celebrity",
+  "lifecycle": {
+    "status": "active",
+    "created_at": "2026-05-20T06:37:30.512655+00:00",
+    "updated_at": "2026-05-20T06:37:30.512655+00:00",
+    "version": "v1"
+  },
+  "generation": {
+    "engine": "dot-skill",
+    "character": "celebrity",
+    "research_profile": "budget-unfriendly",
+    "preset": "dot.celebrity.v1",
+    "prompt_bundle": {
+      "preset": "dot.celebrity.v1",
+      "intake": "prompts/celebrity/intake.md",
+      "research": "prompts/celebrity/research.md",
+      "work_analyzer": "prompts/work_analyzer.md",
+      "persona_analyzer": "prompts/celebrity/persona_analyzer.md",
+      "work_builder": "prompts/work_builder.md",
+      "persona_builder": "prompts/celebrity/persona_builder.md",
+      "merger": "prompts/celebrity/merger.md",
+      "correction_handler": "prompts/correction_handler.md"
+    },
+    "research_profile_bundle": {
+      "research": "prompts/celebrity/budget_unfriendly/research.md",
+      "audit": "prompts/celebrity/budget_unfriendly/audit.md",
+      "synthesis": "prompts/celebrity/budget_unfriendly/synthesis.md",
+      "validation": "prompts/celebrity/budget_unfriendly/validation.md",
+      "persona_analyzer": "prompts/celebrity/budget_unfriendly/persona_analyzer.md",
+      "persona_builder": "prompts/celebrity/budget_unfriendly/persona_builder.md"
+    },
+    "research_profile_references": [
+      "references/celebrity_budget_unfriendly_framework.md",
+      "references/celebrity_budget_unfriendly_template.md"
+    ],
+    "merge_strategy": "deep",
+    "quality_profile": "budget-unfriendly",
+    "knowledge_dirs": [
+      "docs",
+      "messages",
+      "emails",
+      "research/raw",
+      "research/merged",
+      "research/reviews",
+      "transcripts",
+      "subtitles"
+    ],
+    "storage_root": "skills/celebrity",
+    "research_tools": {
+      "subtitle_downloader": "tools/research/download_subtitles.sh",
+      "subtitle_cleaner": "tools/research/srt_to_transcript.py",
+      "research_merger": "tools/research/merge_research.py",
+      "quality_check": "tools/research/quality_check.py"
+    },
+    "created_from": [
+      "用户提供的今何在作品全集（336篇，18门类）",
+      "用户提供的江南作品全集（用于他者视角补充）",
+      "澎湃新闻2025深度访谈",
+      "中国作家网学术批评",
+      "中国文艺评论网",
+      "《中国文学批评》2015年",
+      "香港岭南大学学位论文",
+      "中新网2009年报道",
+      "豆瓣九州门讨论",
+      "搜狐2025年回顾"
+    ],
+    "corrections_count": 0
+  },
+  "source_context": {
+    "domain": "public",
+    "relationship_to_user": "public_figure",
+    "is_real_person": true,
+    "is_public_figure": true,
+    "is_fictional": false
+  },
+  "engine": {
+    "name": "dot-skill",
+    "kind": "meta-skill",
+    "character": "celebrity",
+    "research_profile": "budget-unfriendly",
+    "preset": "dot.celebrity.v1",
+    "prompt_bundle": {
+      "preset": "dot.celebrity.v1",
+      "intake": "prompts/celebrity/intake.md",
+      "research": "prompts/celebrity/research.md",
+      "work_analyzer": "prompts/work_analyzer.md",
+      "persona_analyzer": "prompts/celebrity/persona_analyzer.md",
+      "work_builder": "prompts/work_builder.md",
+      "persona_builder": "prompts/celebrity/persona_builder.md",
+      "merger": "prompts/celebrity/merger.md",
+      "correction_handler": "prompts/correction_handler.md"
+    },
+    "research_profile_bundle": {
+      "research": "prompts/celebrity/budget_unfriendly/research.md",
+      "audit": "prompts/celebrity/budget_unfriendly/audit.md",
+      "synthesis": "prompts/celebrity/budget_unfriendly/synthesis.md",
+      "validation": "prompts/celebrity/budget_unfriendly/validation.md",
+      "persona_analyzer": "prompts/celebrity/budget_unfriendly/persona_analyzer.md",
+      "persona_builder": "prompts/celebrity/budget_unfriendly/persona_builder.md"
+    },
+    "research_profile_references": [
+      "references/celebrity_budget_unfriendly_framework.md",
+      "references/celebrity_budget_unfriendly_template.md"
+    ],
+    "merge_strategy": "deep",
+    "quality_profile": "budget-unfriendly",
+    "knowledge_dirs": [
+      "docs",
+      "messages",
+      "emails",
+      "research/raw",
+      "research/merged",
+      "research/reviews",
+      "transcripts",
+      "subtitles"
+    ],
+    "storage_root": "skills/celebrity",
+    "research_tools": {
+      "subtitle_downloader": "tools/research/download_subtitles.sh",
+      "subtitle_cleaner": "tools/research/srt_to_transcript.py",
+      "research_merger": "tools/research/merge_research.py",
+      "quality_check": "tools/research/quality_check.py"
+    }
+  },
+  "schema_version": "3",
+  "slug": "jin-he-zai",
+  "kind": "meta-skill",
+  "subtype": null,
+  "preset": "dot.celebrity.v1",
+  "id": "meta-skill.celebrity.jin-he-zai",
+  "artifacts": {
+    "combined_skill": "SKILL.md",
+    "work_skill": "work_skill.md",
+    "persona_skill": "persona_skill.md",
+    "work_doc": "work.md",
+    "persona_doc": "persona.md",
+    "manifest": "manifest.json",
+    "combined_name": "celebrity_jin-he-zai",
+    "work_name": "celebrity_jin-he-zai_work",
+    "persona_name": "celebrity_jin-he-zai_persona",
+    "combined_command": "celebrity-jin-he-zai",
+    "work_command": "celebrity-jin-he-zai-work",
+    "persona_command": "celebrity-jin-he-zai-persona"
+  },
+  "compat": {
+    "legacy_command": "/create-icon",
+    "legacy_storage_root": "skills/celebrity",
+    "legacy_type": "celebrity"
+  },
+  "summary": "今何在, 中国网络文学第一代标志性人物，《悟空传》作者，九州幻想世界联合创始人。作家、游戏世界观架构师、编剧。以反抗与自由为核心主题，将西游解读为存在主义悲剧。从精英主义转向反精英的网络民主化倡导者。",
+  "created_at": "2026-05-20T06:37:30.512655+00:00",
+  "updated_at": "2026-05-20T06:37:30.512655+00:00",
+  "version": "v1",
+  "corrections_count": 0
+}
